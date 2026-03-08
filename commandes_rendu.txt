@@ -1,0 +1,65 @@
+    1  git
+    2  git config --global user.name "Khan Ndongo Tenga"
+    3  git config --global user.email "khan.ndongo.tenga.pro@gmail.com"
+    4  cd newsletter
+    5  cd news letter
+    6  cd C:\Users\ndong\OneDrive\Bureau\Cours\Bachelor informatque et gestion\Mise en oeuvre des opérations international
+    7  cd  '/c/Users/ndong/OneDrive/Bureau/Cours/Bachelor informatque et gestion/Mise en oeuvre des opérations international'
+    8  git init
+    9  git clone https://github.com/rockwe/newletters.git
+   10  git branch
+   11  git branch *main
+   12  git branch 
+   13  *main
+   14  git branch evaluation
+   15  exit
+   16  cd C:\Users\ndong\OneDrive\Bureau\Cours\Bachelor informatque et gestion\Mise en oeuvre des opérations international
+   17  cd  '/c/Users/ndong/OneDrive/Bureau/Cours/Bachelor informatque et gestion/Mise en oeuvre des opérations international'
+   18  git statu
+   19  git status
+   20  git main
+   21  git status
+   22  git clone  https://github.com/rockwe/newletters.git
+   23  git clone https://github.com/rockwe/newletters.git
+   24  git branch
+   25  ls
+   26  cd newletters/
+   27  ls
+   28  git branch Khan
+   29  git checkout khan
+   30  git commit -m
+   31  git commit - m
+   32  git add
+   33  git commit - m
+   34  git push
+   35  git pull
+   36  git push 
+   37  git push --set-upstream origin khan
+   38  git push --set-upstream origin khan
+   39  git push --set-upstream origin khan
+   40  git push --set-upstream origin khan
+   41  pwd
+   42  whoami
+   43  date
+   44  pwd
+   45  uname -a
+   46  cd
+   47  cd  c/documents
+   48  cd Documents
+   49  cd /c/Users/ndong/Douments
+   50  cd Documents
+   51  mkdir Linux1 Linux2
+   52  touch Linux1/fihier1 LInux2/fichiers2
+   53  ls -ld Linux1 Linux2
+   54  ls -l Linux1/fichier1 Linux2/fichiers2
+   55  echo "Bienvenue dans le TD" > Linux1/fichier1
+   56  echo "Bienvenue dans le TD" > Linux2/fichiers2
+   57  cat Linux1/fichier1
+   58  cat Linux2/fichiers2
+   59  cd ndong_B2
+   60  mkdir ndong_B2
+   61  cd ndong_B2
+   62  git init
+   63  git end
+   64  history >commandes_rendu.txt
+   65  history > commandes_rendu.txt
